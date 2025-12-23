@@ -1,0 +1,35 @@
+.container1{
+    display: flex;
+    background-color: black;
+    color: white;
+    padding-top: 10px;
+    height: 40px;
+}
+.col1{
+    display: flex;
+    margin-left: 100px;
+    gap: 10px;
+}
+.col2{
+    display: flex;
+    margin-left: 700px;
+    gap: 5px;
+}
+.navbar-nav{
+    margin-left: 200px;
+    gap: 40px;
+}
+.container2{
+    font-size: 20px;
+}
+.navbar-brand{
+    font-size: 40px;
+    color: green;
+}
+.container3{
+    display: flex;
+    gap: 10px;
+}
+.carousel-item{
+    color: black;
+}
